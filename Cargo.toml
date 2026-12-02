@@ -5,9 +5,6 @@ edition = "2024"
 description = "A binary for calculating the current best return from a UK Gilt."
 license = "MIT"
 
-[registry]
-global-min-publish-age = "7 days"
-
 [profile.release]
 codegen-units = 1
 lto = "fat"
